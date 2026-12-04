@@ -1,0 +1,1026 @@
+{
+ "updated": "December 4, 2026 at 3:40 PM",
+ "featured": [
+  {
+   "addr": "1573 East 27th Street",
+   "price": "$2,750,000",
+   "status": "",
+   "type": "Single Family Home",
+   "specs": [
+    "7 bd",
+    "5.5 ba",
+    "2,100 sq ft"
+   ],
+   "desc": "Luxury Triplex House, 7 Oversized Bedrooms, 5.5 Bathrooms, Exquisite Primary Suite, Massive Kosher Kitchen, Den, Fully Finished Basement, Central Air and Private Driveway.",
+   "url": "https://cindyglattre.com/real_estate_listings/active/1573-east-27th-street/",
+   "photo": "l/c1797.jpg"
+  },
+  {
+   "addr": "2997 Avenue R",
+   "price": "$2,700,000",
+   "status": "",
+   "type": "Multi-Family Package",
+   "specs": [
+    "4 two-family homes",
+    "12 bd",
+    "8 ba"
+   ],
+   "desc": "A package of four nearby two-family homes in Marine Park, offered together.",
+   "url": "https://www.thebehfarteam.com/idx/mls-505314-2997_avenue_r_brooklyn_ny_11229",
+   "photo": "l/t505314.jpg"
+  },
+  {
+   "addr": "3453 Bedford Avenue",
+   "price": "$2,499,000",
+   "status": "",
+   "type": "Single Family Home",
+   "specs": [
+    "5 bd",
+    "5 ba",
+    "4,000 sq ft"
+   ],
+   "desc": "Welcome to 3453 Bedford Ave, a beautiful move-in-ready home that truly has it all. Situated on a generous 40 x 100 lot, this spacious residence offers exceptional living space across three floors plus a finished basement, making it ideal for comfortable everyday living and entertaining.",
+   "url": "https://cindyglattre.com/real_estate_listings/active/3453-bedford-avenue/",
+   "photo": "l/c1768.jpg"
+  },
+  {
+   "addr": "2103 Bay Avenue",
+   "price": "$2,250,000",
+   "status": "",
+   "type": "Single Family",
+   "specs": [
+    "6 bd",
+    "4 ba",
+    "3,888 sq ft"
+   ],
+   "desc": "Welcome to 2103 Bay Avenue! This elegant detached gem is nestled in the heart of Midwood, offering exceptional space, timeless charm, and a versatile layout designed for comfortable living and entertaining.",
+   "url": "https://cindyglattre.com/real_estate_listings/active/2103-bay-avenue/",
+   "photo": "l/c1792.jpg"
+  },
+  {
+   "addr": "1383 East 29th Street",
+   "price": "$1,375,000",
+   "status": "In contract",
+   "type": "Single Family Home",
+   "specs": [
+    "3+2 bd",
+    "4 ba",
+    "1,408 sq ft"
+   ],
+   "desc": "Welcome to this fully detached home on a beautiful move-in-ready home situated on a tree-lined block in the heart of prime Midwood.",
+   "url": "https://cindyglattre.com/real_estate_listings/active/1383-east-29th-street/",
+   "photo": "l/c1803.jpg"
+  },
+  {
+   "addr": "3107 Avenue J",
+   "price": "$990,000",
+   "status": "In contract",
+   "type": "Single Family",
+   "specs": [
+    "3 bd",
+    "3 ba",
+    "1,848 sq ft"
+   ],
+   "desc": "Welcome to 3107 Avenue J! This semi attached one family home set on a 20 x 100 lot, offering a comfortable layout and plenty of space to enjoy. From the moment you arrive, you'll appreciate the inviting feel of the home and the possibilities it offers for everyday living.",
+   "url": "https://cindyglattre.com/real_estate_listings/active/3107-avenue-i/",
+   "photo": "l/c1781.jpg"
+  }
+ ],
+ "sold": [
+  {
+   "addr": "3665 Bedford Avenue",
+   "specs": [
+    "4 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/active/3665-bedford-avenue/",
+   "photo": "l/c1788.jpg",
+   "price": "$1,450,000",
+   "date": "2026-11-17",
+   "when": "Nov 2026"
+  },
+  {
+   "addr": "1040 East 24th Street",
+   "specs": [
+    "4 bd",
+    "2.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/active/1040-east-24th-street/",
+   "photo": "l/c1746.jpg",
+   "price": "$1,702,256",
+   "date": "2026-08-13",
+   "when": "Aug 2026"
+  },
+  {
+   "addr": "1473 East 23rd Street",
+   "specs": [
+    "3 bd",
+    "2.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/active/1473-east-21st-street/",
+   "photo": "l/c1733.jpg",
+   "price": "$999,000",
+   "date": "2026-08-07",
+   "when": "Aug 2026"
+  },
+  {
+   "addr": "1217 East 36th Street",
+   "specs": [
+    "10 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/in-contract/1217-east-36th-street/",
+   "photo": "l/c1729.jpg",
+   "price": "$1,510,000",
+   "date": "2026-07-29",
+   "when": "Jul 2026"
+  },
+  {
+   "addr": "1743 East 29th Street",
+   "specs": [
+    "3 bd",
+    "2.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/active/1743-east-29th-street/",
+   "photo": "l/c1752.jpg",
+   "price": "$1,280,000",
+   "date": "2026-07-28",
+   "when": "Jul 2026"
+  },
+  {
+   "addr": "1481 East 23rd Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/in-contract/1481-east-23rd-street-2/",
+   "photo": "l/c1714.jpg",
+   "price": "$1,100,000",
+   "date": "2026-07-08",
+   "when": "Jul 2026"
+  },
+  {
+   "addr": "2611 Avenue S",
+   "specs": [
+    "4 bd",
+    "3.5 ba"
+   ],
+   "url": "https://www.2611avenues.com/",
+   "photo": "l/c1763.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1179 East 29th Street",
+   "specs": [
+    "4 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1179-east-29th-street/",
+   "photo": "l/c1759.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1239 East 31st Street",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1239-east-31st-street/",
+   "photo": "l/c1726.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1213 East 23rd Street",
+   "specs": [
+    "3 bd",
+    "1 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1312-east-23rd-street/",
+   "photo": "l/c1710.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3609 Bedford Avenue",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/3609-bedford-avenue/",
+   "photo": "l/c1698.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1429 East 29th Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1429-east-29th-street/",
+   "photo": "l/c1693.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1537 East 28th Street",
+   "specs": [
+    "4 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1537-east-28th-street/",
+   "photo": "l/c1667.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "995 East 21st Street",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/995-east-21st-street/",
+   "photo": "l/c1662.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2116 Avenue L",
+   "specs": [
+    "7 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2116-avenue-l/",
+   "photo": "l/c1658.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3107 Bedford Avenue",
+   "specs": [
+    "7 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/3107-bedford-avenue/",
+   "photo": "l/c1637.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1544 East 35th Street",
+   "specs": [
+    "3 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1544-east-35th-street/",
+   "photo": "l/c1632.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1503 East 22nd Street",
+   "specs": [
+    "5 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1503-east-22nd-street/",
+   "photo": "l/c1625.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1047 East 26th Street",
+   "specs": [
+    "2,064 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1047-e-26th-street/",
+   "photo": "l/c1617.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2320 Avenue I",
+   "specs": [
+    "4,008 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2320-avenue-i/",
+   "photo": "l/c1613.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1234 East 22nd Street",
+   "specs": [],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1234-e-22nd-street/",
+   "photo": "l/c1608.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1427 East 34th Street",
+   "specs": [
+    "3+1 bd",
+    "2.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/uncategorized/1427-east-34th-street/",
+   "photo": "l/c1601.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1053 East 27th Street",
+   "specs": [
+    "6+2 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1053-e-27th-street/",
+   "photo": "l/c1597.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "998 East 18th Street",
+   "specs": [
+    "2,024 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/998-east-18th-street/",
+   "photo": "l/c1588.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1132 East 32nd Street",
+   "specs": [
+    "8 bd",
+    "9 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/active/1132-east-32nd-street/",
+   "photo": "l/c1565.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1709 Avenue I",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1709-avenue-i/",
+   "photo": "l/c1561.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1323 East 26th Street",
+   "specs": [
+    "6 bd",
+    "7 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1323-east-26th-street/",
+   "photo": "l/c1557.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1176 18th Street",
+   "specs": [
+    "2+1 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1176-18th-street/",
+   "photo": "l/c1550.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1944 23rd Street",
+   "specs": [
+    "3 bd",
+    "2.25 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1944-23rd-street/",
+   "photo": "l/c1537.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3673 Bedford Avenue",
+   "specs": [
+    "3 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/3673-bedford-avenue/",
+   "photo": "l/c1527.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2624 Avenue K",
+   "specs": [
+    "4 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2624-avenue-k/",
+   "photo": "l/c1519.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2303 Avenue K",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://3dvuz.com/3d-model/welcome-to-2303-avenue-k-in-the-heart-of-midwood-brooklyn/skinned/",
+   "photo": "l/c1516.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1701 Avenue I",
+   "specs": [
+    "6 bd",
+    "4 ba"
+   ],
+   "url": "https://3dvuz.com/3d-model/very-special-home-in-midwood-welcome-to-1701-avenue-i/skinned/",
+   "photo": "l/c1512.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1160 East 21st Street",
+   "specs": [
+    "4 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1160-east-21th-street/",
+   "photo": "l/c1507.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2107 Avenue N",
+   "specs": [
+    "6 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2107-avenue-n/",
+   "photo": "l/c1495.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1192 East 18th Street",
+   "specs": [
+    "3 bd",
+    "2 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1192-e-18th-street/",
+   "photo": "l/c1487.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1667 East 24th Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1667-e-24th-street/",
+   "photo": "l/c1483.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "4035 Bedford Avenue",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/4035-bedford-avenue/",
+   "photo": "l/c1475.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1172 East 19th Street",
+   "specs": [
+    "2,246 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1172-e-19th-st-brooklyn-ny-11230/",
+   "photo": "l/c1441.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1231 East 27th Street",
+   "specs": [
+    "2,344 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1231-e-27th-st-brooklyn-ny-11210/",
+   "photo": "l/c1437.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2502 Avenue M",
+   "specs": [
+    "7,000 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2502-avenue-m/",
+   "photo": "l/c1433.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3396 Bedford Avenue",
+   "specs": [
+    "3 bd",
+    "2.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/3396-bedford-avenue/",
+   "photo": "l/c1422.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2713 Avenue N",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://3dvuz.com/3d-model/welcome-to-2713-avenue-n/skinned/",
+   "photo": "l/c1402.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3515 Bedford Avenue",
+   "specs": [
+    "5 bd",
+    "4 ba"
+   ],
+   "url": "https://3dvuz.com/3d-model/28439-2/skinned/",
+   "photo": "l/c1394.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1234 East 34th Street",
+   "specs": [
+    "1,261 sq ft"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1377/",
+   "photo": "l/c1377.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1218 East 21st Street",
+   "specs": [
+    "7 bd",
+    "7 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1218-east-21st-street/",
+   "photo": "l/c1302.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3452 Bedford Avenue",
+   "specs": [
+    "5 bd",
+    "3.5 ba"
+   ],
+   "url": "https://3dvuz.com/3d-model/live-in-luxury-welcome-to-3452-bedford-avenue-in-midwood-brooklyn/skinned/",
+   "photo": "l/c1294.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "916 East 28th Street",
+   "specs": [
+    "4 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/916-e-28th-st-brooklyn-ny-11210/",
+   "photo": "l/c1272.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1585 East 36th Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1585-e-36th-st-brooklyn-ny-11234/",
+   "photo": "l/c1268.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1223 East 28th Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1223-e-28th-st-brooklyn-ny-11210/",
+   "photo": "l/c1264.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2223 Avenue M",
+   "specs": [
+    "4 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2223-avenue-m-brooklyn-ny-11210/",
+   "photo": "l/c1260.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1052 East 22nd Street",
+   "specs": [
+    "4 bd",
+    "6 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1052-e-22nd-st-brooklyn-ny-11210/",
+   "photo": "l/c1256.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1372 East 29th Street",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1372-e-29th-st-brooklyn-ny-11210/",
+   "photo": "l/c1252.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2810 Avenue I",
+   "specs": [
+    "6 bd",
+    "6 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2810-avenue-i-brooklyn-ny-11210/",
+   "photo": "l/c1248.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1038 East 28th Street",
+   "specs": [
+    "5 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1038-e-28th-st-brooklyn-ny-11210/",
+   "photo": "l/c1240.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1359 East 31st Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1359-e-31st-st-brooklyn-ny-11210/",
+   "photo": "l/c1236.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1725 East 32nd Street",
+   "specs": [
+    "3 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1725-e-32nd-st-brooklyn-ny-11234/",
+   "photo": "l/c1232.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "3507 Bedford Avenue",
+   "specs": [
+    "6 bd",
+    "5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/3507-bedford-ave-brooklyn-ny-11210/",
+   "photo": "l/c1227.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "2050 Coleman Street",
+   "specs": [
+    "3 bd",
+    "3 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/2050-coleman-st-brooklyn-ny-11234/",
+   "photo": "l/c1223.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1724 East 31st Street",
+   "specs": [
+    "5 bd",
+    "4 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1724-e-31st-st-brooklyn-ny-11234/",
+   "photo": "l/c1219.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1195 East 21st Street",
+   "specs": [
+    "5 bd",
+    "3.5 ba"
+   ],
+   "url": "https://cindyglattre.com/real_estate_listings/sold/1195-e-21st-st-brooklyn-ny-11210/",
+   "photo": "l/c1211.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1099 East 21st Street",
+   "specs": [
+    "3+2 bd",
+    "3.5 ba"
+   ],
+   "url": "http://Www.1099east21.com",
+   "photo": "l/c1057.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "1362 East 31st Street",
+   "specs": [
+    "4+4 bd",
+    "5.5 ba"
+   ],
+   "url": "http://Www.1362east31.com",
+   "photo": "l/c1054.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  },
+  {
+   "addr": "921 East 31st Street",
+   "specs": [
+    "3+1 bd",
+    "2.5 ba"
+   ],
+   "url": "http://Www.921east31.com",
+   "photo": "l/c1050.jpg",
+   "price": "",
+   "date": "",
+   "when": ""
+  }
+ ],
+ "team": [
+  {
+   "addr": "1432 29th Street",
+   "price": "$5,800,000",
+   "details": "10 bd · 11 ba · 10,764 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506298-1432_29th_street_brooklyn_ny_11210",
+   "photo": "l/t506298.jpg"
+  },
+  {
+   "addr": "1492 24th Street",
+   "price": "$4,400,000",
+   "details": "6 bd · 4.75 ba · 4,000 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-504004-1492_24th_street_brooklyn_ny_11210",
+   "photo": "l/t504004.jpg"
+  },
+  {
+   "addr": "1488 9th Street",
+   "price": "$4,200,000",
+   "details": "5 bd · 1.5 ba · 1,907 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505763-1488_9th_street_brooklyn_ny_11230",
+   "photo": "l/t505763.jpg"
+  },
+  {
+   "addr": "1855 13th Street",
+   "price": "$2,585,000",
+   "details": "5 bd · 2.75 ba · 2,928 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-501510-1855_13th_street_brooklyn_ny_11229",
+   "photo": "l/t501510.jpg"
+  },
+  {
+   "addr": "2401 Avenue L",
+   "price": "$2,250,000",
+   "details": "8 bd · 3.75 ba · 4,071 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-502644-2401_avenue_l_brooklyn_ny_11210",
+   "photo": "l/t502644.jpg"
+  },
+  {
+   "addr": "1604 22nd Street",
+   "price": "$2,200,000",
+   "details": "8 bd · 3.5 ba · 2,200 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505940-1604_22nd_street_brooklyn_ny_11210",
+   "photo": "l/t505940.jpg"
+  },
+  {
+   "addr": "1450 Ocean Avenue",
+   "price": "$1,899,000",
+   "details": "4 ba · 3,280 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-503682-1450_ocean_avenue_brooklyn_ny_11230",
+   "photo": "l/t503682.jpg"
+  },
+  {
+   "addr": "1534 27th Street",
+   "price": "$1,799,000",
+   "details": "4 bd · 3.5 ba · 2,730 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505075-1534_27th_street_brooklyn_ny_11229",
+   "photo": "l/t505075.jpg"
+  },
+  {
+   "addr": "1080 18th Street",
+   "price": "$1,670,000",
+   "details": "4 bd · 2.5 ba · 2,400 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506186-1080_18th_street_brooklyn_ny_11230",
+   "photo": "l/t506186.jpg"
+  },
+  {
+   "addr": "945 15th Street",
+   "price": "$1,650,000",
+   "details": "3 ba",
+   "url": "https://www.thebehfarteam.com/idx/mls-499350-945_15th_street_brooklyn_ny_11230",
+   "photo": "l/t499350.jpg"
+  },
+  {
+   "addr": "1917 26th Street",
+   "price": "$1,550,000",
+   "details": "3 bd · 2.5 ba · 1,854 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506212-1917_26th_street_brooklyn_ny_11229",
+   "photo": "l/t506212.jpg"
+  },
+  {
+   "addr": "1776 29th Street",
+   "price": "$1,499,000",
+   "details": "4 bd · 1.5 ba · 2,080 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505575-1776_29th_street_brooklyn_ny_11229",
+   "photo": "l/t505575.jpg"
+  },
+  {
+   "addr": "1217 31st Street",
+   "price": "$1,395,000",
+   "details": "7 bd · 3.25 ba · 1,848 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506118-1217_31st_street_brooklyn_ny_11210",
+   "photo": "l/t506118.jpg"
+  },
+  {
+   "addr": "1543 38th Street",
+   "price": "$1,350,000",
+   "details": "8 bd · 4 ba · 2,166 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-503695-1543_38th_street_brooklyn_ny_11234",
+   "photo": "l/t503695.jpg"
+  },
+  {
+   "addr": "908 18th Street",
+   "price": "$1,299,000",
+   "details": "4 bd · 2.75 ba · 2,880 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505654-908_18th_street_brooklyn_ny_11230",
+   "photo": "l/t505654.jpg"
+  },
+  {
+   "addr": "213 Ryder Avenue",
+   "price": "$1,290,000",
+   "details": "4 bd · 1.75 ba · 1,400 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-505266-213_ryder_avenue_brooklyn_ny_11230",
+   "photo": "l/t505266.jpg"
+  },
+  {
+   "addr": "373 Bay Ridge Avenue",
+   "price": "$1,249,000",
+   "details": "3,210 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506010-373_bay_ridge_avenue_brooklyn_ny_11230",
+   "photo": "l/t506010.jpg"
+  },
+  {
+   "addr": "1119 13th Street",
+   "price": "$1,059,000",
+   "details": "3 bd · 2.25 ba · 1,540 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-504447-1119_13th_street_brooklyn_ny_11230",
+   "photo": "l/t504447.jpg"
+  },
+  {
+   "addr": "918 32nd Street",
+   "price": "$965,000",
+   "details": "3 bd · 3.25 ba · 1,900 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506476-918_32nd_street_brooklyn_ny_11210",
+   "photo": "l/t506476.jpg"
+  },
+  {
+   "addr": "3115 Kings Highway",
+   "price": "$888,000",
+   "details": "3 bd · 2.75 ba · 2,127 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506017-3115_kings_highway_brooklyn_ny_11234",
+   "photo": "l/t506017.jpg"
+  },
+  {
+   "addr": "3117 Kings Highway",
+   "price": "$888,000",
+   "details": "2 bd · 2.75 ba · 1,280 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-506015-3117_kings_highway_brooklyn_ny_11234",
+   "photo": "l/t506015.jpg"
+  },
+  {
+   "addr": "1632 38th Street",
+   "price": "$765,000",
+   "details": "3 bd · 1.5 ba · 1,373 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-502394-1632_38th_street_brooklyn_ny_11234",
+   "photo": "l/t502394.jpg"
+  },
+  {
+   "addr": "1350 Ocean Parkway #3F",
+   "price": "$430,000",
+   "details": "2 bd · 1 ba · 900 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-499115-1350_ocean_parkway_3f_brooklyn_ny_11230",
+   "photo": "l/t499115.jpg"
+  },
+  {
+   "addr": "2425 Kings Highway #D20",
+   "price": "$319,900",
+   "details": "1 bd · 1 ba · 760 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-503375-2425_kings_highway_d20_brooklyn_ny_11229",
+   "photo": "l/t503375.jpg"
+  },
+  {
+   "addr": "1222 82nd Street #97",
+   "price": "$270,000",
+   "details": "1 bd · 1 ba · 430 sq ft",
+   "url": "https://www.thebehfarteam.com/idx/mls-504211-1222_82nd_street_97_brooklyn_ny_11236",
+   "photo": "l/t504211.jpg"
+  }
+ ]
+}

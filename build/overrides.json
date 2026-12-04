@@ -1,0 +1,22 @@
+{
+ "_about": "Status checks for Cindy's featured listings against the Behfar Team site (MLS) and public records (StreetEasy recorded closings). build.py applies these on top of cindyglattre.com. status: active | in contract | sold | off market.",
+ "rename": {"3107 Avenue I": "3107 Avenue J"},
+ "add_from_team": ["505314"],
+ "team_extra": {"505314": {"addr": "2997 Avenue R", "type": "Multi-Family Package", "specs": ["4 two-family homes", "12 bd", "8 ba"], "desc": "A package of four nearby two-family homes in Marine Park, offered together."}},
+ "featured": {
+  "1383 East 29th Street": {"status": "in contract", "price": 1375000, "source": "Behfar Team MLS 505671: Pending (updated 11/23/2026)", "checked": "2026-12-04"},
+  "1573 East 27th Street": {"status": "active", "price": 2750000, "source": "Behfar Team MLS 505081: Active", "checked": "2026-12-04"},
+  "2103 Bay Avenue": {"status": "active", "price": 2250000, "source": "StreetEasy: for sale $2,250,000 (Behfar Team)", "checked": "2026-12-04"},
+  "3665 Bedford Avenue": {"status": "sold", "sold_price": 1450000, "sold_date": "2026-11-17", "source": "StreetEasy: sold 11/17/2026 $1,450,000", "checked": "2026-12-04"},
+  "1222 East 22nd Street": {"status": "off market", "source": "StreetEasy: no longer available 11/16/2026, no recorded sale", "checked": "2026-12-04"},
+  "3107 Avenue J": {"status": "in contract", "price": 990000, "source": "Behfar Team MLS 502280: Pending; StreetEasy: in contract", "checked": "2026-12-04"},
+  "3453 Bedford Avenue": {"status": "active", "price": 2499000, "source": "StreetEasy: for sale $2,499,000 (Behfar Team)", "checked": "2026-12-04"},
+  "1743 East 29th Street": {"status": "sold", "sold_price": 1280000, "sold_date": "2026-07-28", "source": "StreetEasy recorded closing 07/28/2026", "checked": "2026-12-04"},
+  "1040 East 24th Street": {"status": "sold", "sold_price": 1702256, "sold_date": "2026-08-13", "source": "StreetEasy recorded closing 08/13/2026", "checked": "2026-12-04"},
+  "881 East 23rd Street": {"status": "off market", "source": "No current listing found (StreetEasy, Behfar active list); last seen on Realtor.com early 2026", "checked": "2026-12-04"},
+  "1473 East 23rd Street": {"status": "sold", "sold_price": 999000, "sold_date": "2026-08-07", "source": "StreetEasy: sold 08/07/2026", "checked": "2026-12-04"},
+  "1217 East 36th Street": {"status": "sold", "sold_price": 1510000, "sold_date": "2026-07-29", "source": "StreetEasy recorded closing 07/29/2026", "checked": "2026-12-04"},
+  "1481 East 23rd Street": {"status": "sold", "sold_price": 1100000, "sold_date": "2026-07-08", "source": "StreetEasy recorded closing 07/08/2026", "checked": "2026-12-04"},
+  "2601 Avenue P": {"status": "off market", "source": "No current listing (StreetEasy, Zillow, RE/MAX)", "checked": "2026-12-04"}
+ }
+}
