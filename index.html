@@ -68,7 +68,8 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
 .rcard b{flex:1;font-weight:400;font-size:18px;line-height:1.3}
 .rcard small{display:block;font-size:13px;color:#666;margin-top:2px}
 .arrow{flex:none;font-size:24px;font-weight:300;line-height:1}
-.gshelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.gshelf{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:16px}
+.gshelf .gbook{flex:0 0 calc((100% - 24px)/3)}
 .gbook{display:block;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s}
 .gbook:hover{transform:translateY(-3px)}
 .gbook{position:relative;color:#fff;text-decoration:none}
@@ -115,13 +116,8 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
 <section class="col" id="guides">
   <h2>Guides &amp; Info</h2>
   <p class="hint">Free guides from Cindy</p>
-  <div class="rlist">
-    <a class="rcard" href="https://cindyglatt.com/guides/moving-to-brooklyn.pdf" target="_blank" rel="noopener">
-      <img class="cover" src="guides/moving-to-brooklyn.jpg" alt="" width="80" height="80">
-      <b>Moving to Brooklyn<small>Neighborhoods, costs and a moving checklist (PDF)</small></b><span class="arrow" aria-hidden="true">⟶</span>
-    </a>
-  </div>
   <div class="gshelf">
+    <a class="gbook" href="https://cindyglatt.com/guides/moving-to-brooklyn.pdf" target="_blank" rel="noopener" aria-label="Moving to Brooklyn: a moving guide (PDF)"><img src="guides/moving-to-brooklyn.jpg" alt="Moving to Brooklyn: a moving guide" width="480" height="600" loading="lazy"><span class="gt"><small>Moving guide</small><b>Moving to Brooklyn</b></span></a>
     <a class="gbook" href="https://cindyglatt.com/guides/selling-your-brooklyn-home.pdf" target="_blank" rel="noopener" aria-label="Selling Your Brooklyn Home: a seller's guide (PDF)"><img src="guides/selling-your-brooklyn-home.jpg" alt="Selling Your Brooklyn Home: a seller's guide" width="480" height="600" loading="lazy"><span class="gt"><small>Seller&#39;s guide</small><b>Selling Your Brooklyn Home</b></span></a>
     <a class="gbook" href="https://cindyglatt.com/guides/midwood.pdf" target="_blank" rel="noopener" aria-label="Midwood neighborhood guide (PDF)"><img src="guides/midwood.jpg" alt="Midwood neighborhood guide" width="480" height="600" loading="lazy"><span class="gt"><small>Neighborhood guide</small><b>Midwood</b></span></a>
     <a class="gbook" href="https://cindyglatt.com/guides/marine-park.pdf" target="_blank" rel="noopener" aria-label="Marine Park neighborhood guide (PDF)"><img src="guides/marine-park.jpg" alt="Marine Park neighborhood guide" width="480" height="600" loading="lazy"><span class="gt"><small>Neighborhood guide</small><b>Marine Park</b></span></a>
