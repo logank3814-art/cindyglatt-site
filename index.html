@@ -68,6 +68,11 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
 .rcard b{flex:1;font-weight:400;font-size:18px;line-height:1.3}
 .rcard small{display:block;font-size:13px;color:#666;margin-top:2px}
 .arrow{flex:none;font-size:24px;font-weight:300;line-height:1}
+.gshelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.gbook{display:block;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s}
+.gbook:hover{transform:translateY(-3px)}
+.gbook img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:380px){.gshelf{gap:8px}}
 </style>
 
 <style>
@@ -111,6 +116,15 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
       <b>Moving to Brooklyn<small>Neighborhoods, costs and a moving checklist (PDF)</small></b><span class="arrow" aria-hidden="true">⟶</span>
     </a>
   </div>
+  <div class="gshelf">
+    <a class="gbook" href="https://cindyglatt.com/guides/selling-your-brooklyn-home.pdf" target="_blank" rel="noopener" aria-label="Selling Your Brooklyn Home: a seller's guide (PDF)"><img src="guides/selling-your-brooklyn-home.jpg" alt="Selling Your Brooklyn Home: a seller's guide" width="400" height="500" loading="lazy"></a>
+    <a class="gbook" href="https://cindyglatt.com/guides/midwood.pdf" target="_blank" rel="noopener" aria-label="Midwood neighborhood guide (PDF)"><img src="guides/midwood.jpg" alt="Midwood neighborhood guide" width="400" height="500" loading="lazy"></a>
+    <a class="gbook" href="https://cindyglatt.com/guides/marine-park.pdf" target="_blank" rel="noopener" aria-label="Marine Park neighborhood guide (PDF)"><img src="guides/marine-park.jpg" alt="Marine Park neighborhood guide" width="400" height="500" loading="lazy"></a>
+    <a class="gbook" href="https://cindyglatt.com/guides/ditmas-park.pdf" target="_blank" rel="noopener" aria-label="Ditmas Park neighborhood guide (PDF)"><img src="guides/ditmas-park.jpg" alt="Ditmas Park neighborhood guide" width="400" height="500" loading="lazy"></a>
+    <a class="gbook" href="https://cindyglatt.com/guides/kensington.pdf" target="_blank" rel="noopener" aria-label="Kensington neighborhood guide (PDF)"><img src="guides/kensington.jpg" alt="Kensington neighborhood guide" width="400" height="500" loading="lazy"></a>
+    <a class="gbook" href="https://cindyglatt.com/guides/borough-park.pdf" target="_blank" rel="noopener" aria-label="Borough Park neighborhood guide (PDF)"><img src="guides/borough-park.jpg" alt="Borough Park neighborhood guide" width="400" height="500" loading="lazy"></a>
+  </div>
+  <p class="note">Tap a guide to open it. Free to download and share.</p>
   <hr class="rule">
 </section>
 
