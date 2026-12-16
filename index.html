@@ -111,6 +111,13 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
 .more{display:flex;justify-content:center;margin:24px 0 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--tan);color:var(--ink);text-decoration:none;font:700 15px Lato,sans-serif;border:0;cursor:pointer}
 .btn.line{background:none;color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:400}
+.news{text-align:center}
+.news form{display:flex;gap:10px;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.news input[type=email]{flex:1 1 220px;min-height:48px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.06);color:#fff;font:15px Lato,sans-serif}
+.news input[type=email]::placeholder{color:var(--soft)}
+.news input[type=email]:focus{outline:2px solid var(--tan);outline-offset:2px}
+.news .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.news .msg{min-height:1.4em;margin:12px 0 0;font-size:14px;color:var(--tan)}
 .note{text-align:center;font-size:12px;color:var(--soft);margin:12px 0 0}
 </style>
 <section class="col" id="guides">
@@ -155,6 +162,19 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;l
 footer{text-align:center;font-size:12px;color:#8E8E8E;padding:30px 16px 40px;line-height:1.8}
 footer a{color:#A8A8A8}
 </style>
+<section class="col news" id="newsletter">
+  <h2>Brooklyn Market Updates</h2>
+  <p class="hint">New listings, recent sales and neighborhood news from Cindy, straight to your inbox.</p>
+  <form id="newsform" novalidate>
+    <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required>
+    <button class="btn" type="submit">Subscribe</button>
+  </form>
+  <p class="msg" id="newsmsg" role="status" aria-live="polite"></p>
+  <p class="note">No spam. Unsubscribe anytime.</p>
+  <hr class="rule">
+</section>
+
 <section class="col contact" id="contact">
   <h2>Let's Talk</h2>
   <p>A lifelong Brooklyn resident, I help buyers, sellers, landlords and tenants across Midwood, Marine Park, Ditmas Park, Kensington and Borough Park. Love where you live.</p>
@@ -190,6 +210,22 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   sold=d.sold;document.getElementById('soldn').textContent=d.sold.length;drawSold();
   fill(tgrid,d.team.map(t=>tile(t,t.price,t.addr)).join(''),d.team.length);
 }).catch(()=>{fgrid.innerHTML='<p class="note" style="grid-column:1/-1;padding:24px">Listings could not load. See cindyglattre.com.</p>'});
+}
+
+{
+const f=document.getElementById('newsform'),m=document.getElementById('newsmsg');
+if(f)f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const em=f.email.value.trim();
+  if(f.website.value){m.textContent="Thanks! You're on the list.";f.reset();return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){m.textContent='Please enter a valid email address.';f.email.focus();return;}
+  const b=f.querySelector('button');b.disabled=true;m.textContent='Signing you up…';
+  try{
+    await fetch('https://docs.google.com/forms/d/e/1FAIpQLSfxz56oOm-qHzotfTJ7npc2PqURo7N7YhFJvxPWvXk6bdO59A/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.44956943':em})});
+    m.textContent="Thanks! You're on the list.";f.reset();
+  }catch(err){m.textContent='Something went wrong. Please try again, or email cindy@thebehfarteam.com.';}
+  b.disabled=false;
+});
 }
 </script>
 </body>
